@@ -115,7 +115,7 @@
         '<div class="skp-top">' +
           '<img class="skp-logo" src="' + base + 'images/skog-logo.png" alt="SK&Ouml;G">' +
           '<h2 class="skp-title" id="skp-title">Missed Black Friday?<span>Take 10% off.</span></h2>' +
-          '<p class="skp-sub">Our holiday thank-you.</p>' +
+          '<p class="skp-sub">Still time to save!</p>' +
         '</div>' +
         '<div class="skp-perf" aria-hidden="true"></div>' +
         '<div class="skp-bot">' +
