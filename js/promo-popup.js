@@ -70,7 +70,7 @@
 
   var css = [
     '.skp-overlay{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px;animation:skp-fade .25s ease-out}',
-    '.skp-card{position:relative;width:100%;max-width:420px;max-height:calc(100vh - 32px);overflow:auto;background:#1a1a1a;color:#fff;border-radius:14px;border-top:6px solid #E60909;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.45);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.4}',
+    '.skp-card{position:relative;width:100%;max-width:420px;max-height:calc(100vh - 32px);overflow-x:hidden;overflow-y:auto;background:#1a1a1a;color:#fff;border-radius:14px;border-top:6px solid #E60909;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.45);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.4}',
     '.skp-top{padding:28px 24px 20px}',
     '.skp-logo{height:34px;width:auto;margin:0 auto 12px;display:block}',
     '.skp-title{font-family:Oswald,Impact,"Arial Narrow",sans-serif;font-weight:600;font-size:34px;line-height:1.05;margin:0 0 8px;color:#fff}',
