@@ -5,8 +5,8 @@
  * remove the <script src=".../js/promo-popup.js"> line from the pages, or set
  * PROMO.enabled to false below.
  *
- * Shows to every visitor (new or returning) once per browser session, only
- * between PROMO.start and PROMO.end. Add ?promo=preview to any URL to see it
+ * Shows on every homepage load, and once per browser session on other pages,
+ * only between PROMO.start and PROMO.end. Add ?promo=preview to any URL to see it
  * outside that window (for checking before it goes live).
  */
 (function () {
@@ -37,7 +37,9 @@
   function markSeen() {
     try { sessionStorage.setItem(PROMO.storageKey, '1'); } catch (e) {}
   }
-  if (!preview && seen()) return;
+  // The homepage shows it on every load; other pages only once per visit.
+  var isHome = /^\/(index(\.html)?)?$/.test(location.pathname);
+  if (!preview && !isHome && seen()) return;
 
   function track(name) {
     if (typeof gtag === 'function') {
