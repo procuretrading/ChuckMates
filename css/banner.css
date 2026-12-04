@@ -1,0 +1,18 @@
+/* Top stats banner (shown above the sticky header on every page) */
+.stats-banner {
+  background: var(--primary-red, #E60909);
+  color: #ffffff;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+  padding: 0.55rem 1rem;
+}
+
+@media (max-width: 480px) {
+  .stats-banner {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.75rem;
+  }
+}
