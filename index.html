@@ -647,9 +647,9 @@ nav ul.submenu a { display: block; padding: 0.6rem 1.25rem; white-space: nowrap;
   }
 }
 
-.sold-badge { display: flex; justify-content: center; padding: 1rem 1.5rem 0; }
-.sold-badge span { display: inline-block; background: var(--primary-red); color: var(--white); font-weight: 700; font-size: 1.15rem; letter-spacing: 0.02em; line-height: 1.3; text-align: center; padding: 0.7rem 1.75rem; border-radius: 999px; box-shadow: var(--shadow); }
-@media (max-width: 480px) { .sold-badge span { font-size: 1rem; padding: 0.6rem 1.25rem; } }
+.sold-stat { margin-bottom: 0.9rem; }
+.sold-stat-number { display: block; font-size: 2.6rem; line-height: 1; font-weight: 800; letter-spacing: -0.01em; color: var(--primary-red); font-variant-numeric: tabular-nums; }
+.sold-stat-label { display: block; margin-top: 0.3rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--secondary-gray); }
 .reviews-cta { max-width: 1000px; margin: 0 auto; padding: 3rem 2rem; display: flex; align-items: center; justify-content: center; gap: 3rem; flex-wrap: wrap; }
 .reviews-cta-text { flex: 1 1 320px; max-width: 480px; text-align: center; }
 .reviews-cta-text h2 { font-size: min(1.85rem, 5.2vw); white-space: nowrap; margin-bottom: 0.75rem; color: var(--primary-black); }
@@ -753,10 +753,9 @@ nav ul.submenu a { display: block; padding: 0.6rem 1.25rem; white-space: nowrap;
         </div>
     </div>
 
-    <div class="sold-badge"><span>Over 200,000 Chuck Mates sold</span></div>
-
     <section class="reviews-cta">
         <div class="reviews-cta-text">
+            <div class="sold-stat"><span class="sold-stat-number">200,000+</span><span class="sold-stat-label">Chuck Mates sold to date</span></div>
             <h2>See What Customers Are Saying</h2>
             <p>Real reviews of Chuck Mates<sup class="tm">®</sup> from real users. Watch the video, then watch more on our Reviews page.</p>
             <a href="reviews.html" class="cta-button" rel="noopener" target="_blank">Reviews</a>
