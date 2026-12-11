@@ -13,7 +13,7 @@
   'use strict';
 
   var PROMO = {
-    enabled: true,
+    enabled: false,
     code: '26WYAPOZ',
     // 4:00 pm Eastern (EST, UTC-5) on Dec 1, 2026
     start: Date.parse('2026-12-01T16:00:00-05:00'),
