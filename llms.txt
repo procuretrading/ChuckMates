@@ -13,7 +13,7 @@ SKÖG® TOOLS was founded by a commercial pilot and applies an aviation-reliabil
 
 ## Guides
 
-- [Blog](https://skogtools.com/blog/index.html): Guides and how-tos on tire inflation, valve stems, tire pressure gauges, and getting the most out of Chuck Mates® gear.
+- [Blog](https://skogtools.com/blog/): Guides and how-tos on tire inflation, valve stems, tire pressure gauges, and getting the most out of Chuck Mates® gear.
 - [Open-Flow vs Closed-Flow Tire Chuck for Portable Inflators](https://skogtools.com/blog/open-vs-closed-tire-chuck.html): The difference between open-flow and closed-flow tire chucks, and why portable inflators need open-flow.
 - [How to Inflate the Inner Tire on a Dually Truck or RV](https://skogtools.com/blog/how-to-inflate-inner-dually-tire.html): Reaching the inner dual valve stem through the hand hole with a long-reach chuck or extension.
 - [Door Placard vs Sidewall PSI: Which Tire Pressure to Use](https://skogtools.com/blog/door-placard-vs-sidewall-tire-pressure.html): Why the door-jamb placard pressure is the target, not the tire sidewall's maximum PSI.
