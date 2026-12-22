@@ -632,13 +632,14 @@ nav ul.submenu a { display: block; padding: 0.6rem 1.25rem; white-space: nowrap;
   .creator-demo h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: 1.5rem; color: var(--primary-black); }
   .creator-demo video { display: block; width: 100%; max-height: 80vh; background: #000; border-radius: 8px; box-shadow: var(--shadow); }
   .creator-text { text-align: left; margin: 0 0 1.5rem; }
-  .creator-text:last-child { margin: 2rem 0 0; }
-  .creator-text p, .creator-text ul, .creator-text blockquote { margin-bottom: 1rem; }
-  .creator-text h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; color: var(--primary-black); }
-  .creator-text h3 { font-size: 1.05rem; margin: 1.25rem 0 0.5rem; color: var(--primary-black); }
-  .creator-text ul { padding-left: 1.25rem; }
-  .creator-text blockquote { border-left: 4px solid var(--primary-red); background: var(--light-gray); padding: 0.75rem 1rem; }
+  .creator-text p { margin-bottom: 1rem; }
   .creator-text a { color: var(--primary-red); }
+  .creator-footnote { text-align: left; margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color); font-size: 0.85rem; line-height: 1.55; color: var(--secondary-gray); }
+  .creator-footnote h2 { font-size: 1rem; margin-bottom: 0.5rem; color: var(--primary-black); }
+  .creator-footnote h3 { font-size: 0.9rem; margin: 0.9rem 0 0.25rem; color: var(--primary-black); }
+  .creator-footnote p, .creator-footnote ul, .creator-footnote blockquote { margin-bottom: 0.5rem; }
+  .creator-footnote ul { padding-left: 1.25rem; }
+  .creator-footnote blockquote { border-left: 3px solid var(--border-color); padding-left: 0.75rem; }
 </style>
 </head>
 <body>
@@ -686,9 +687,10 @@ nav ul.submenu a { display: block; padding: 0.6rem 1.25rem; white-space: nowrap;
             <source src="videos/platinum-8v1-creator-demo.mp4" type="video/mp4">
             <a href="videos/platinum-8v1-creator-demo.mp4">Download the video</a>
         </video>
-        <div class="creator-text">
+        <div class="creator-text" style="margin-top: 1.5rem;">
             <p>Reach out to us with any questions directly to <a href="mailto:sales@skogtools.com">sales@skogtools.com</a></p>
-
+        </div>
+        <aside class="creator-footnote">
             <h2>Remember FTC Disclosure &mdash; Required Language</h2>
             <p>You received this product free of charge from [Chuck Mates / SKOG Tools] in exchange for your honest review. Per FTC guidelines, you are required to clearly disclose this in your content.</p>
 
@@ -705,7 +707,7 @@ nav ul.submenu a { display: block; padding: 0.6rem 1.25rem; white-space: nowrap;
                 <li><strong>Amazon:</strong> Note in the review that the product was received free of charge.</li>
             </ul>
             <p>Disclosure must appear prominently &mdash; not buried in a description, pinned comment, or small text. Non-disclosure may result in FTC penalties.</p>
-        </div>
+        </aside>
     </main>
 
     <footer>
