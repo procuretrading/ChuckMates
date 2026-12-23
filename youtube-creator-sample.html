@@ -639,21 +639,24 @@ nav ul.submenu a { display: block; padding: 0.6rem 1.25rem; white-space: nowrap;
   .fit h2 { margin: 0 0 0.4rem; font-size: 1.3rem; }
   .fit p { margin-bottom: 0.5rem; }
   .fit p:last-child { margin-bottom: 0; font-size: 0.95rem; color: var(--secondary-gray); }
-  .pick-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
-  .pick-card { background: var(--white); border: 1px solid var(--border-color); border-top: 4px solid var(--primary-red); border-radius: 8px; box-shadow: var(--shadow); display: flex; flex-direction: column; overflow: hidden; }
+  /* Each card is a subgrid over 7 shared rows, so photo, badge, title, text, list, fit notes and buttons line up across a pair. */
+  .pick-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; row-gap: 0; }
+  .pick-card { background: var(--white); border: 1px solid var(--border-color); border-top: 4px solid var(--primary-red); border-radius: 8px; box-shadow: var(--shadow); display: grid; grid-template-rows: subgrid; grid-row: span 7; overflow: hidden; }
   .pick-card.premium { border-top-color: var(--premium-orange); }
   .pick-card.premium .product-badge { background: var(--premium-orange); }
   .pick-card.premium .btn-primary { background: var(--premium-orange); }
   .pick-card.premium .btn-primary:hover { background: #E05A00; }
   .pick-card > img { width: 100%; height: 260px; object-fit: contain; background: var(--white); padding: 1rem; }
-  .pick-body { padding: 0 1.5rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+  .pick-body { display: contents; }
+  .pick-body > * { margin-left: 1.5rem; margin-right: 1.5rem; }
+  .pick-body .product-badge { justify-self: start; align-self: start; }
   .pick-body h3 { font-size: 1.3rem; line-height: 1.25; margin-bottom: 0.5rem; color: var(--primary-black); }
   .pick-body > p { color: var(--secondary-gray); font-size: 0.95rem; margin-bottom: 0.75rem; }
-  .match { margin: 0.25rem 0 1.25rem; padding-top: 0.9rem; border-top: 1px solid var(--border-color); font-size: 0.93rem; }
+  .match { margin: 0.25rem 1.5rem 1.25rem; padding-top: 0.9rem; border-top: 1px solid var(--border-color); font-size: 0.93rem; }
   .match div { margin-bottom: 0.5rem; }
   .match dt { font-weight: 700; color: var(--primary-black); }
   .match dd { color: var(--secondary-gray); }
-  .pick-actions { margin-top: auto; display: flex; flex-direction: column; gap: 0.6rem; align-items: stretch; }
+  .pick-actions { margin-bottom: 1.5rem; align-self: start; display: flex; flex-direction: column; gap: 0.6rem; align-items: stretch; }
   .pick-actions .btn { color: var(--white); display: block; }
   .pick-actions .listing { font-size: 0.9rem; text-align: center; }
   .pick-card.compact > img { height: 190px; }
@@ -688,6 +691,7 @@ nav ul.submenu a { display: block; padding: 0.6rem 1.25rem; white-space: nowrap;
   @media (max-width: 700px) {
     .picker h1 { font-size: 1.7rem; }
     .pick-grid { grid-template-columns: minmax(0, 1fr); }
+    .pick-card + .pick-card { margin-top: 1.5rem; }
     .fit { grid-template-columns: 1fr; }
     .fit img { width: 100%; height: 180px; }
     .request .two { grid-template-columns: minmax(0, 1fr); }
